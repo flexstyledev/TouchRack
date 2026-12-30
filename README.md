@@ -57,6 +57,6 @@ For full setup, usage and packaging instructions, see [GUIDE.md](GUIDE.md).
 
 TouchRack's original application code is licensed **GPL-3.0-only**; see [LICENSE](LICENSE), [COPYING](COPYING) and [LICENSE_NOTICE.txt](LICENSE_NOTICE.txt). Copyright Michael “Flexstyle” Birch. Third-party code retains its original licenses and notices.
 
-The bundled clean-room VST2 compatibility code is documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). JUCE and any ASIO SDK are obtained separately. Before distributing binaries, verify the applicable JUCE, VST3 and ASIO license elections, corresponding-source obligations, notices and branding requirements described in [LICENSING_REVIEW.md](LICENSING_REVIEW.md).
+The bundled clean-room VST2 compatibility code by Xaymar is documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). JUCE and any ASIO SDK are obtained separately. Before distributing binaries, verify the applicable JUCE, VST3 and ASIO license elections, corresponding-source obligations, notices and branding requirements described in [LICENSING_REVIEW.md](LICENSING_REVIEW.md).
 
 VST and ASIO are marks of Steinberg Media Technologies GmbH. No affiliation or endorsement is implied.
