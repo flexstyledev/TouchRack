@@ -2,7 +2,7 @@
 
 ![TouchRack wordmark](Assets/logo.png)
 
-**A touchscreen-oriented Windows VST host for live keyboardists, instrumentalists and performers.**
+**A touchscreen-oriented Windows plugin host for live keyboardists, instrumentalists and performers.**
 
 TouchRack is an open-source, native C++17 project built with JUCE. It brings instruments, effects, routing and performance controls together in a five-lane live rack.
 
